@@ -1,0 +1,43 @@
+# Node modules & build artifacts
+node_modules/
+dist/
+build/
+.cache/
+
+# Logs & debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.idea/
+.vscode/
+
+# Uploaded or generated files
+uploads/
+output/
+temp/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+
+# Coverage / testing
+coverage/
+.nyc_output/
+
+# Locks (optional, if you don’t want to commit them)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
